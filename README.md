@@ -1,36 +1,33 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Joblify Africa
+
+**Helping young people in Africa find remote jobs online.**
+
+Joblify Africa is an open source platform that brings remote job opportunities in one place for African talent. Most job sites are made for the US and Europe, charge fees, and do not show jobs that Africans can apply for. Joblify Africa fills that gap.
+
+## Why Joblify Africa?
+
+Many young people in Kenya and across Africa have skills, but they do not know where to find genuine remote work. Joblify Africa makes it easy to discover remote jobs, learn what skills companies want, and apply with confidence, for free.
+
+## Features
+
+- Browse remote jobs that are open to African applicants
+- Search and filter jobs by category and skill
+- Simple, mobile friendly design for low data users
+- Free for job seekers, no fees to apply
+- Built for the African job market
+
+## Tech Stack
+
+- HTML
+- CSS
+- JavaScript
+- GitHub Pages / Hosting
+
+> This project is growing and we welcome contributions. If you use React or want to improve the design, you are welcome to help.
 
 ## Getting Started
 
-First, run the development server:
-
+### Clone the project
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+git clone https://github.com/BM-Mlambo/Joblify-Africa.git
+cd Joblify-Africa
